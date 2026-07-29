@@ -1,0 +1,6 @@
+stage,raw_logged_users,users_reached,conversion_pct,pct_of_previous_stage,drop_off_pct,users_lost
+Visited Site,200,200,100.0,100.0,0.0,0
+Signup Started,150,200,100.0,100.0,0.0,0
+Details Filled,96,192,96.0,96.0,4.0,8
+Email Verified,52,96,48.0,50.0,50.0,96
+Purchase Completed,44,44,22.0,45.8,54.2,52
